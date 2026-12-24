@@ -1,0 +1,21 @@
+[project]
+name = "batchjsonl"
+version = "0.1.0"
+description = "One config file and one rows file to build and read LLM batch JSONL for OpenAI, Anthropic and Gemini. Offline, zero dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+batchjsonl = "batchjsonl.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["batchjsonl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

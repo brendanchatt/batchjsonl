@@ -1,0 +1,6 @@
+provider = "openai"
+model = "gpt-4o-mini"
+system = "Classify the review as positive or negative. Reply with one word."
+prompt = "Review: {text}"
+temperature = 0
+max_tokens = 16

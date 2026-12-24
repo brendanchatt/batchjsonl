@@ -1,0 +1,3 @@
+{"custom_id": "r1", "params": {"model": "claude-haiku-4-5", "max_tokens": 16, "messages": [{"role": "user", "content": "Review: Loved it"}], "system": "Classify the review as positive or negative. Reply with one word.", "temperature": 0}}
+{"custom_id": "r2", "params": {"model": "claude-haiku-4-5", "max_tokens": 16, "messages": [{"role": "user", "content": "Review: Broken on arrival"}], "system": "Classify the review as positive or negative. Reply with one word.", "temperature": 0}}
+{"custom_id": "r3", "params": {"model": "claude-haiku-4-5", "max_tokens": 16, "messages": [{"role": "user", "content": "Review: Fine I guess"}], "system": "Classify the review as positive or negative. Reply with one word.", "temperature": 0}}
